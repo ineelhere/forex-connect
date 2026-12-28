@@ -14,18 +14,16 @@ class forex_connection(ExperimentalBaseConnection):
         pass
 
     def get_data_source_df(self):
-        # Return the DataFrame with the IMF data
+        # The endpoint serves the European Central Bank reference rates only
         data = {
-            'Abbreviation': ['imf', 'rba', 'boc', 'snb', 'cbr', 'nbu', 'bnro', 'boi', 'nob', 'cbn', 'ecb'],
-            'Full_Name': ['International Monetary Fund', 'Reserve Bank of Australia', 'Bank of Canada', 'Swiss National Bank',
-                          'Central Bank of Russia', 'National Bank of Ukraine', 'National Bank of Romania', 'Bank Of Israel',
-                          'Norges Bank', 'Central Bank of Nigeria', 'European Central Bank']
+            'Abbreviation': ['ecb'],
+            'Full_Name': ['European Central Bank']
         }
         return pd.DataFrame(data)
     
     @st.cache_data()
     def query(_self, base=None, symbols=None, places=None, source=None):
-        base_url = 'https://api.exchangerate.host/latest'
+        base_url = 'https://allratestoday.com/api/compat/exchangerate-host/latest'
         params = {'base': base} if base else {'base': 'USD'}
 
         # Add optional parameters to the request if provided

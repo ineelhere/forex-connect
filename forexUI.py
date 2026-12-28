@@ -47,7 +47,7 @@ def forexUI():
                     'places': places,
                     'source': selected_abbreviation
                 }
-                query_url = f'https://api.exchangerate.host/latest?{"&".join(f"{key}={value}" for key, value in query_params.items() if value)}'
+                query_url = f'https://allratestoday.com/api/compat/exchangerate-host/latest?{"&".join(f"{key}={value}" for key, value in query_params.items() if value)}'
                 st.success(f'Query URL: {query_url}')
             else:
                 st.error('Failed to retrieve data. Please check your inputs and try again.')
