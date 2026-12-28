@@ -2,7 +2,7 @@
 
 Explore Foreign Currency Exchange rates 💰 in real-time
 
-The data is being obtained from the API provided by [https://exchangerate.host](https://exchangerate.host/).
+The data is being obtained from the API provided by [allratestoday.com](https://allratestoday.com/migrate/exchangerate-host/) (European Central Bank reference rates).
 
 Please visit the app for more details!
 

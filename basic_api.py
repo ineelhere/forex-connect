@@ -2,7 +2,7 @@ import requests
 import pandas as pd
 
 def query(base=None, symbols=None, amount=None, callback=None, places=None, source=None):
-    base_url = 'https://api.exchangerate.host/latest'
+    base_url = 'https://allratestoday.com/api/compat/exchangerate-host/latest'
     params = {'base': 'USD'}  # Assuming base currency is always USD
 
     # Add optional parameters to the request if provided
